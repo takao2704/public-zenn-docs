@@ -3,7 +3,7 @@ title: "ソラカメPro の ズームを使ってみた"
 emoji: "🔎"
 type: "tech"
 topics: ["SORACOM", "ソラカメ", "Python", "macOS"]
-published: false
+published: true
 ---
 
 :::message
