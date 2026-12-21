@@ -12,12 +12,12 @@ published: true
 
 ## はじめに
 
-この記事は [SORACOM Advent Calendar 2026](https://qiita.com/advent-calendar/2026/soracom) シリーズ1の19日目の記事……のはずでした。
+この記事は [SORACOM Advent Calendar 2026](https://qiita.com/advent-calendar/2026/soracom) **シリーズ2の19日目** の記事です。
 
+:::details シリーズ1の19日目に書くはずが……
 ![シリーズ1の19日目が埋まり、シリーズ2の19日目に「用地確保」をしたtaka○。「これはみんな取らないでくださいね！フリじゃないよ！！」](/images/soracam-pro-zoom/advent-calendar-chat.png)
 *実際のやり取りをもとに、名前や発言の一部を変えて生成AIで再現しました。*
-
-というわけで、この記事は **シリーズ2の19日目** の記事です。
+:::
 
 ソラカメProが発売されました。
 
