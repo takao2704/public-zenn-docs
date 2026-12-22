@@ -18,6 +18,23 @@ This file provides guidance to agents when working with code in this repository.
 
 以下は本リポジトリの既存記事（例: [articles/button-to-lineworks-with-flux.md](articles/button-to-lineworks-with-flux.md), [articles/forms-sending-photo.md](articles/forms-sending-photo.md), [articles/vpg-sim-based-routing-mas120.md](articles/vpg-sim-based-routing-mas120.md), [articles/soracom-air-tariff-cheatsheet.md](articles/soracom-air-tariff-cheatsheet.md), [articles/soracamimg-to-azure.md](articles/soracamimg-to-azure.md) 等) から抽出した、文章構成・文調・表記の実態と推奨ルールです。
 
+### 新規記事の注意書き
+
+`articles/*.md` に新しく書く記事には、テーマや公開設定を問わず、初稿から次の注意書きを入れます。
+フロントマターを閉じる `---` の後に空行を置き、本文の最初にこの3行をそのまま貼り付けます。
+
+```markdown
+:::message
+「[一般消費者が事業者の表示であることを判別することが困難である表示](https://www.caa.go.jp/policies/policy/representation/fair_labeling/guideline/assets/representation_cms216_230328_03.pdf)」の運用基準に基づく開示: この記事は記載の日付時点で[株式会社ソラコム](https://soracom.jp/)に所属する社員が執筆しました。個人の検証・学習の記録として執筆したものです（記事の内容は公式な製品仕様やサポート対象を示すものではありません）。
+:::
+```
+
+- 文面と2つのリンクは固定です。推敲やリンクの整形でも変更しません。
+- 既存の記事をひな形にした場合は、古い注意書きを上の定型文に差し替えます。すでに同じものがあれば追加しません。
+- `## はじめに`、`## TL;DR`、Advent Calendar の案内やほかの注意事項は、このブロックの後に置きます。
+
+### 原稿の書式と構成
+
 - フロントマター（必須/推奨）
   - 必須: `title`, `emoji`, `type` は `tech` を基本、`topics` は配列、`published` を明示（true/false）
   - 任意: `published_at`（公開日時を固定表示したい場合のみ）
@@ -66,6 +83,7 @@ This file provides guidance to agents when working with code in this repository.
 ### レビューチェックリスト（運用用）
 
 - [ ] フロントマターが揃っている（title/emoji/type/topics/published）
+- [ ] 新規記事では、フロントマター直後に上記の注意書きが1回だけあり、文面と2つのリンクが一致している
 - [ ] 「はじめに」と「まとめ」がある（H2 推奨）
 - [ ] 手順は番号付き/画像は絶対パス
 - [ ] コードブロックに言語指定（bash/ini 等）

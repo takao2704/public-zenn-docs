@@ -24,6 +24,8 @@ published: true
 ---
 ```
 
+For every new `articles/*.md` draft, copy the three-line `:::message` block from “新規記事の注意書き” in [AGENTS.md](AGENTS.md) immediately after the frontmatter, before any heading or other notice. Verify it appears once with the exact wording and both links intact.
+
 ## Common Commands
 
 ### Image Path Management
@@ -68,5 +70,4 @@ Articles primarily cover:
 - No package.json or Node.js dependencies
 - Manual content management through Zenn CLI
 - SORACOM CLI is used for data collection and monitoring utilities
-- Articles contain Japanese disclaimer text for corporate compliance
 - Use zsh scripts for automation utilities
